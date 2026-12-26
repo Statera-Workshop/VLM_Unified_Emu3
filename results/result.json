@@ -1,0 +1,17 @@
+{
+ "name": "vlm4_emu3",
+ "group": "P4_VLM",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.75,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.128,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 17:40",
+ "notes": "Emu3-Chat 8B (Wang et al. 2024), Transformers conversion; weights BAAI/Emu3-Chat-hf; shape 0.990, relation 0.510; parsable replies 200/200; peak VRAM 19.3 GiB; seed 777"
+}
